@@ -1,25 +1,15 @@
-FINANCIAL DAMAGE REPORT - VERSION 1
+FINANCIAL DAMAGE REPORT v3
+Upload all seven app files to the ROOT of your existing GitHub repository, replacing the old files. Do not upload this README or financial backups if you do not want them public.
 
-Files are a static, offline-capable Progressive Web App.
-No server or bank connection is used after installation and caching.
+FILES: index.html, app.js, style.css, sw.js, manifest.webmanifest, icon.svg, icon.png
 
-MAC PREVIEW:
-Open Terminal in this folder and run: python3 -m http.server 8000
-Visit http://localhost:8000 in Safari on the Mac. This is for preview, not iPhone installation.
+UPGRADE:
+1. Export a JSON backup from the old app before uploading.
+2. In your GitHub repository root, upload the seven replacement files and commit changes.
+3. Wait for Actions > Pages build and deployment to succeed.
+4. On iPhone open the existing Home Screen app while online; close and reopen. If the old version persists, refresh the GitHub Pages URL in Safari while online. Avoid deleting the Home Screen app or clearing site data unless you have a verified backup.
+5. Test in Airplane Mode. Keep regular JSON backups.
 
-IPHONE INSTALL (free GitHub Pages HTTPS bootstrap):
-1. Create a GitHub account if needed, and a PUBLIC repository named financial-damage-report.
-2. Upload the CONTENTS of this folder (not the folder itself) to the repository root. Do NOT upload any backup JSON or personal financial information.
-3. Repository Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
-4. Wait for the Pages URL, typically https://USERNAME.github.io/financial-damage-report/ . Open that exact URL in iPhone Safari.
-5. Share > Add to Home Screen > Open as Web App > Add.
-6. Launch from the icon once while online, then test in Airplane Mode.
-7. Data stays in browser storage on the iPhone, not in GitHub. Export backups regularly.
+DATA: v1 backup data (expenses, bills, statements, budget and limits) is migrated in place. Savings target and actual deposits are new fields. Data is stored in localStorage on the device, not in GitHub.
 
-NOTE: GitHub Pages is a free static hosting endpoint for the initial install and updates, not an always-running personal server. Offline operation depends on cached assets remaining available. Removing site data or the web app can erase local records.
-
-CURRENT LIMITATIONS:
-Receipt OCR not yet implemented. Photo picker does not save photos.
-Untracked credit-card statement differences are displayed for review, NOT automatically assigned to a spending month.
-Recurring expenses are monthly only, and appear as monthly scheduled expenses.
-The application uses localStorage; manual backups are strongly recommended.
+NOTES: Monthly savings target is a recurring goal, deposits are recorded separately and never counted as spending. Statement differences are for review, not automatically assigned to a month. Receipt OCR is not implemented. This app is not password-protected and should be used on a secured device.
